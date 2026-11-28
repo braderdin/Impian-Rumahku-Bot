@@ -34,7 +34,7 @@ python-dateutil>=2.9.0.post0
 decorator>=5.3.1
 proglog>=0.1.10
 
-# Local LLM GGUF Engine (Qwen 2.5 3B GGUF)
+# Local LLM GGUF Engine (Qwen 3.5 4B GGUF)
 --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
 huggingface-hub>=0.28.0
 llama-cpp-python>=0.3.0
